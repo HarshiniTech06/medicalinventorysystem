@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing Page</title>
+    <link rel="stylesheet" href="billing.css">
+</head>
+<body>
+
+<h2>Billing</h2>
+
+<input type="text" id="customerName" placeholder="Customer Name">
+
+<select id="medicineSelect"></select>
+
+<input type="number" id="quantity" placeholder="Quantity">
+
+<button onclick="addItem()">Add</button>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Medicine</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Subtotal</th>
+        </tr>
+    </thead>
+    <tbody id="billTable"></tbody>
+</table>
+
+<h3>Total: ₹ <span id="totalAmount">0</span></h3>
+
+<button onclick="saveBill()">Save Bill</button>
+
+<script src="billing.js"></script>
+</body>
+</html>

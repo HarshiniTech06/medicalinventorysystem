@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Medical Inventory Dashboard </title>
+    <link rel = "stylesheet" href = "dashboard.css">
+</head>
+<body>
+    <div class = "container">
+        <header>
+            <h1> Medical Inventory Dashboard </h1>
+            <p> Welcome, <span id="username" ></span> | Role: <span id="role"></span></p>
+        </header>
+        <main>
+            <div class = "dashboard-cards">
+                <div class = "cards">
+                    <h3> Total medicines </h3>
+                    <p id="totalMedicines">0</p>
+                </div>
+                <div class = "cards">
+                    <h3> Low stocks</h3>
+                    <p id="LowStocks">0</p>
+                </div>
+                <div class="cards">
+                    <h3> Expiring Soon </h3>
+                    <p id="expiringSoon">0</p>
+                </div>
+                <div class = "cards">
+                    <h3> Total suppliers </h3>
+                    <p id="totalSuppliers">0</p>
+                </div>
+            </div>
+        <div class="quickactions">
+            <h3> Quick Actions</h3>
+            <div class="action-buttons">
+                <button onclick="gotoadd()"> Add Medicines </button>
+                <button onclick="gotoview()"> View Medicines </button>
+                <button onclick="gotoview()"> Update Medicines </button>
+                <button onclick="gotoview()"> Delete Medicines </button>
+                <button onclick="suppliermanagement()"> Supplier Management </button> 
+                <button onclick="billingpage()"> Billing Page </button>
+            </div>
+        </div>
+        </main>
+
+    
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ===== CENTER CONTAINER ===== */
+.container {
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+    height: 100vh;
+}
+
+/* ===== LOGIN CARD ===== */
+.card {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    text-align: center; /* centers heading & form elements */
+    margin-top: -50px;
+}
+
+/* ===== PROJECT TITLE ===== */
+.project-title {
+    font-size: 36px;
+    color: #2e9c20; /* blue for medical theme */
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-align:center;
+}
+
+/* ===== INPUT FIELDS ===== */
+input {
+    width: 100%;
+    padding: 12px 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005ea3;
+}
+
+/* ===== MESSAGE ===== */
+#message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: red;
+}/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ===== CENTER CONTAINER ===== */
+.container {
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+    height: 100vh;
+}
+
+/* ===== LOGIN CARD ===== */
+.card {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    text-align: center; /* centers heading & form elements */
+}
+
+/* ===== PROJECT TITLE ===== */
+.project-title {
+    font-size: 36px;
+    color: #0078d7; /* blue for medical theme */
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* ===== INPUT FIELDS ===== */
+input {
+    width: 100%;
+    padding: 12px 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005ea3;
+}
+
+/* ===== MESSAGE ===== */
+#message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: red;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supplier Management</title>
+    <link rel="stylesheet" href="supplier.css">
+</head>
+<body>
+
+<h2>Supplier Management</h2>
+
+<div class="form-box">
+    <input type="text" id="supplier_name" placeholder="Supplier Name">
+    <input type="text" id="contact_number" placeholder="Contact Number">
+    <input type="email" id="email" placeholder="Email">
+    <textarea id="address" placeholder="Address"></textarea>
+    <button onclick="addSupplier()">Add Supplier</button>
+</div>
+
+<hr>
+
+<h3>Supplier List</h3>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Contact</th>
+            <th>Email</th>
+            <th>Address</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="supplierTable">
+    </tbody>
+</table>
+
+<script src="supplier.js"></script>
+
+</body>
+</html>

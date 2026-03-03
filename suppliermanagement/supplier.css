@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+.form-box {
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    display: block;
+    margin: 8px 0;
+    padding: 8px;
+    width: 300px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #f2f2f2;
+}

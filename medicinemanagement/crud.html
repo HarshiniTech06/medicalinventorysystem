@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Management</title>
+    <link rel="stylesheet" href="crud.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Medicine Management</h2>
+
+    <button class="add-btn" onclick="showForm()">Add Medicine</button>
+
+    <div class="form-container" id="medicineForm" style="display:none;">
+        <input type="hidden" id="medicineId">
+
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="batch_no" placeholder="Batch No">
+        <input type="date" id="expiry_date">
+        <input type="number" id="price" placeholder="Price">
+        <input type="number" id="quantity" placeholder="Quantity">
+        <input type="number" id="supplier_id" placeholder="Supplier ID">
+
+        <button onclick="saveMedicine()">Save</button>
+        <button onclick="hideForm()">Cancel</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Batch</th>
+                <th>Expiry</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Supplier</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="medicineTable"></tbody>
+    </table>
+</div>
+
+<script src="crud.js"></script>
+</body>
+</html>

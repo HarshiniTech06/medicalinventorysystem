@@ -1,0 +1,115 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #6b7280;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: space-between;
+}
+
+/* ===== CARD ===== */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    flex: 1 1 250px;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== CARD TEXT ===== */
+.card h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 26px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+/* ===== QUICK ACTIONS ===== */
+.quick-actions {
+    max-width: 400px;
+    margin: 60px auto 0;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+}
+
+.quick-actions h3 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* ===== BUTTONS ===== */
+.action-buttons button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.action-buttons button:hover {
+    background-color: #1e40af;
+    transform: scale(1.02);
+}
